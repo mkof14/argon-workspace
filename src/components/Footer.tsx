@@ -75,6 +75,7 @@ export default function Footer({ depts, isAdmin, dark, onTheme, onLang, onSearch
         <nav aria-label="AGRON Inc."><h3>AGRON Inc.</h3>
           <a href="https://www.agron1.com" target="_blank" rel="noopener">agron1.com</a>
           <a href="https://stardome.life" target="_blank" rel="noopener">stardome.life</a>
+          <a href="https://lab.agron1.com/" target="_blank" rel="noopener">{t("lab_site", lang)}</a>
           <a href="mailto:info@agron1.com">info@agron1.com</a>
           <a href="mailto:info@agron1.com?subject=AGRON%20Workspace%20support">{t("support", lang)}</a></nav>
       </div>

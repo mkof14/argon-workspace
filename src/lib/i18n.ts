@@ -174,6 +174,7 @@ const S: Record<string, { en: string; ru: string }> = {
   sys_mail_test_p: { en: "Logs in to Gmail with the password from Vercel and sends a test email to you.", ru: "Входит в Gmail с паролем из Vercel и отправляет вам тестовое письмо." },
   sys_mail_fail: { en: "Not working:", ru: "Не работает:" },
   main_site: { en: "Go to agron1.com", ru: "Перейти на agron1.com" },
+  lab_site: { en: "AGRON Integration Lab", ru: "AGRON Integration Lab" },
   sys_title: { en: "System", ru: "Система" },
   sys_health: { en: "Service health", ru: "Состояние сервисов" },
   sys_ok: { en: "All systems working", ru: "Всё работает" },
