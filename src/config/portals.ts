@@ -73,6 +73,7 @@ export const PORTALS: Record<string, Portal[]> = {
   company: [
     p("agron1.com", "https://www.agron1.com/", L("Company website", "Сайт компании", "Сайт компанії", "موقع الشركة")),
     p("stardome.life", "https://stardome.life/", L("StarDome product website", "Сайт продукта StarDome", "Сайт продукту StarDome", "موقع StarDome")),
+    p("AGRON Integration Lab", "https://lab.agron1.com/", L("AGRON Integration Lab", "AGRON Integration Lab", "AGRON Integration Lab", "AGRON Integration Lab")),
     p("Google Workspace", "https://workspace.google.com/dashboard", L("Company email, calendar and drive", "Почта, календарь и диск компании", "Пошта, календар і диск компанії", "البريد والتقويم والملفات")),
     p("Microsoft Teams", "https://teams.microsoft.com/", L("Chat and calls", "Чат и звонки", "Чат і дзвінки", "الدردشة والمكالمات")),
   ],
